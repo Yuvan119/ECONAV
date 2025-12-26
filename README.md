@@ -1,1 +1,13 @@
-# ECONAV
+EcoRoute is a smart web-based navigation system developed to assist users in finding efficient routes between their current location and a chosen destination. In today’s fast-paced transportation environment, users often require flexible route options rather than a single fixed path. EcoRoute addresses this need by providing multiple route choices and allowing users to make informed decisions based on distance, travel time, and convenience.
+
+The system begins by detecting the user’s current geographical location using real-time location services available in modern web browsers. This ensures that route planning is accurate and dynamically adapted to the user’s actual position. The destination entered by the user in text form is converted into geographic coordinates through a geocoding service, enabling precise mapping and routing.
+
+Once the source and destination coordinates are obtained, EcoRoute communicates with an external routing service to generate two different routes. The first route is an optimized route designed to provide efficient travel based on standard routing preferences, while the second route acts as an alternative path, offering flexibility in case of traffic congestion, road conditions, or personal preference. Each route includes calculated distance and estimated travel time values.
+
+The generated routes are displayed on an interactive digital map using modern mapping libraries. Visual differentiation is used to clearly distinguish between the optimized route and the alternative route, making it easy for users to compare options. Destination markers and route highlighting improve map clarity and enhance user interaction.
+
+After selecting a preferred route, the system enables real-time navigation by continuously tracking the user’s live location. The user’s movement is updated dynamically on the map, and travel speed is calculated and displayed during navigation. This real-time feedback helps users stay oriented and follow the selected route effectively.
+
+The backend of EcoRoute is implemented using Python and the Flask framework, which manages routing requests, geocoding operations, and communication between the frontend and external routing services. The frontend is developed using HTML, JavaScript, and interactive mapping libraries, ensuring a responsive and user-friendly interface.
+
+Overall, EcoRoute provides a practical navigation solution that combines real-time location tracking, dual-route planning, and interactive visualization. The system enhances traditional navigation approaches by giving users greater control and flexibility, making it suitable for applications in intelligent transportation systems, eco-friendly navigation, and smart mobility solutions.
